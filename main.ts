@@ -5,7 +5,7 @@ import { join } from "node:path";
 // that is true about toasters and owners — the owner scrapes the crumb
 // tray with a fork — and the punchline is the toaster's own verb, popping.
 const entry =
-  "Every morning I hold my lever down and get warm for you, and you thank me by scraping my crumb tray with a fork. I'm done — this toaster is popping out.";
+  "Every morning I hold my lever down to warm you, and you thank me by scraping my crumb tray with a fork. I'm done—this toaster is popping out.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
